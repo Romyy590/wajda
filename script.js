@@ -3,290 +3,341 @@ const translations = {
   ar: {
     dir: "rtl",
     nav: {
-      brand: "Wajda Tech",
+      brand: "Salhi Roumeissa",
       home: "الرئيسية",
-      services: "خدماتنا",
-      portfolio: "أعمالنا",
-      contact: "اتصل بنا"
+      services: "خدماتي",
+      portfolio: "أعمالي",
+      contact: "تواصل معي"
     },
     hero: {
-      welcome: "نحن Wajda Tech",
+      welcome: "أنا Salhi Roumeissa",
       typing: [
         "تطوير المواقع الإلكترونية",
         "تطبيقات الهواتف الذكية",
         "تصميم واجهات المستخدم UI/UX",
         "مونتاج الفيديو الاحترافي",
-        "حملات الإعلانات الممولة"
+        "أتمتة وفيديوهات الذكاء الاصطناعي"
       ],
-      description: "شريكك للنجاح الرقمي في الجزائر 🇩🇿. نقوم بتصميم وبناء حلول برمجية متكاملة: مواقع إلكترونية حديثة، تطبيقات هواتف مخصصة، أنظمة ذكية، تصاميم هوية بصرية إبداعية، مونتاج فيديو احترافي، وحملات إعلانية ممولة لتطوير أعمالك وضمان نموها.",
+      description: "مطورة ويب ومصممة متكاملة من الجزائر 🇩🇿. أقوم بتصميم وبناء حلول برمجية متكاملة: مواقع إلكترونية حديثة، تطبيقات هواتف مخصصة، أتمتة وفيديوهات الذكاء الاصطناعي، تصاميم هوية بصرية إبداعية، ومونتاج فيديو احترافي لتطوير أعمالك وضمان نموها.",
       btnEmail: "أرسل بريداً إلكترونياً",
-      btnWhatsapp: "تحدث معنا على واتساب"
+      btnWhatsapp: "تحدث معي على واتساب"
     },
     services: {
-      title: "ما الذي يمكننا القيام به لأجلك",
-      badge: "خدماتنا",
-      description: "اكتشف الخدمات الرقمية المميزة التي تقدمها وجدة تيك، والمصممة لضمان نجاح ونمو عملك في السوق الرقمي.",
+      title: "ما الذي يمكنني القيام به لأجلك",
+      badge: "خدماتي",
+      description: "اكتشف الخدمات الرقمية المميزة التي أقدمها، والمصممة لضمان نجاح ونمو عملك في السوق الرقمي.",
       webDev: {
         title: "تطوير المواقع والتطبيقات",
-        desc: "نقوم بتصميم وبناء مواقع إئتلافية ديناميكية وتطبيقات هواتف مخصصة تناسب احتياجات عملك وتضمن أداءً عالياً."
+        desc: "أقوم بتصميم وبناء مواقع ويب ديناميكية وتطبيقات هواتف مخصصة تناسب احتياجات عملك وتضمن أداءً عالياً."
       },
       design: {
         title: "التصميم وتجربة المستخدم UI/UX",
-        desc: "نصمم واجهات مستخدم جميلة وعصرية وسهلة الاستخدام إلى جانب هويات بصرية وتصاميم جرافيك مميزة تجذب الانتباه."
+        desc: "أصمم واجهات مستخدم جميلة وعصرية وسهلة الاستخدام إلى جانب هويات بصرية وتصاميم جرافيك مميزة تجذب الانتباه."
       },
       video: {
         title: "مونتاج الفيديو الاحترافي",
-        desc: "نقدم خدمات مونتاج الفيديو الاحترافي، والمؤثرات البصرية، وتعديل الألوان لإنتاج محتوى ترويجي جذاب ومؤثر."
+        desc: "أقدم خدمات مونتاج الفيديو الاحترافي، والمؤثرات البصرية، وتعديل الألوان لإنتاج محتوى ترويجي جذاب ومؤثر."
       },
       ads: {
         title: "حملات الإعلانات الممولة",
-        desc: "نقوم بإنشاء وإدارة وتحسين الحملات الإعلانية الممولة على منصات التواصل الاجتماعي لزيادة المبيعات والانتشار."
+        desc: "أقوم بإنشاء وإدارة وتحسين الحملات الإعلانية الممولة على منصات التواصل الاجتماعي لزيادة المبيعات والانتشار."
       }
     },
     work: {
-      title: "أعمالنا ومشاريعنا",
-      description: "تصفح المشاريع والحلول الرقمية التي تم تصميمها وتطويرها بنجاح بواسطة فريق وجدة تيك لمختلف العملاء.",
+      title: "أعمالي ومشاريعي",
+      description: "تصفح المشاريع والحلول الرقمية التي قمت بتصميمها وتطويرها بنجاح لمختلف العملاء.",
       filterAll: "كل المشاريع",
       filterWeb: "مواقع ويب",
       filterApp: "تطبيقات الهواتف",
       filterDesign: "التصميم والجرافيك",
       filterVideo: "مونتاج الفيديو",
-      filterAI: "أتمتة الذكاء الاصطناعي",
+      filterAI: "فيديوهات الذكاء الاصطناعي ai",
       btnView: "زيارة الموقع",
       projects: {
         houcine: "متجر إلكتروني سريع ومتجاوب بالكامل لبيع الهواتف النقالة وإكسسواراتها، متاح لتجربة شراء سلسة وسريعة.",
         academy: "منصة تعليمية تفاعلية تقدم دروساً وفروضاً واختبارات لجميع الأطوار التعليمية في الجزائر.",
         afiidah: "موقع ويب تعريفي مميز لشركة Afiidah يقدم خدمات الشركة بأسلوب عصري وتجاوب كامل.",
+        hsaLaserTitle: "HSA Laser - صفحة هبوط طبية تجميلية",
+        hsaLaser: "صفحة هبوط احترافية (Landing Page) لمركز طبي تجميلي متخصص في نزع الشعر بالليزر، مصممة لجذب العملاء وعرض الخدمات بأسلوب عصري.",
+        oquijaTitle: "Oquija - موقع عيادة طبية",
+        oquija: "موقع إلكتروني متكامل لعيادة طبية (كلينيك) يستعرض التخصصات والخدمات الصحية بتصميم أنيق ومتجاوب.",
         dawidoc: "تطبيق متكامل لحجز مواعيد الأطباء والبحث عن التخصصات الطبية وتسهيل التواصل في الجزائر.",
         linkus: "تصميم واجهة المستخدم وتجربة المستخدم (UI/UX) لتطبيق Linkus، مع التركيز على سهولة الاستخدام والمظهر العصري.",
         designSocial: "حزمة تصاميم احترافية لمنشورات مواقع التواصل الاجتماعي لزيادة التفاعل وإبراز الهوية البصرية.",
         designBranding: "تصميم هوية بصرية كاملة وتنسيقات تسويقية مبتكرة لتعزيز حضور العلامة التجارية.",
         designVisual: "تصميم بنرات ولوحات إعلانية مميزة وشعارات مخصصة تتناسب مع متطلبات السوق.",
         videoCommercial: "فيديو ترويجي إعلاني ديناميكي مع تأثيرات بصرية جذابة وتعديل ألوان سينمائي متناسق.",
+        videoPromo2Title: "مونتاج فيديو احترافي وإبداعي",
+        videoPromo2: "مونتاج فيديو ترويجي متكامل مع انتقالات سلسة، تصحيح ألوان، وتنسيق بصري جذاب ومؤثر.",
         videoTafadis: "إعلان تجاري ترويجي مميز يتضمن مؤثرات صوتية احترافية، تعديل ألوان متناسق وإخراج عالي الجودة.",
         videoCake: "فيديو ترويجي قصير ومميز للمأكولات والحلويات مع انتقالات سلسة ومونتاج سينمائي جذاب.",
         videoYoutube: "مونتاج وتعديل محتوى يوتيوب بطريقة مشوقة مع إضافة نصوص، انتقالات وتأثيرات بصرية مميزة.",
-        aiChatbot: "نظام رد ذكي متكامل مدعوم بالذكاء الاصطناعي لأتمتة خدمة العملاء والرد التلقائي السريع على الرسائل والاستفسارات."
+        aiVideo1Title: "تحريك تفاصيل الفستان بالذكاء الاصطناعي",
+        aiVideo1Desc: "تحويل صورة ثابتة إلى فيديو احترافي يبرز أدق تفاصيل التصميم والحركة بالذكاء الاصطناعي.",
+        aiVideo2Title: "تحويل الصورة إلى فيديو AI",
+        aiVideo2Desc: "تحريك الصور الثابتة وتحويلها إلى مشاهد فيديو ديناميكية واقعية باستخدام تقنيات الذكاء الاصطناعي.",
+        aiVideo3Title: "فيديو إعلاني بالذكاء الاصطناعي 1",
+        aiVideo3Desc: "إنتاج فيديو ترويجي إبداعي مولّد بالذكاء الاصطناعي بجودة بصرية عالية وحركة سلسة.",
+        aiVideo4Title: "فيديو إعلاني بالذكاء الاصطناعي 2",
+        aiVideo4Desc: "تصميم وتحريك محتوى مرئي جذاب بالذكاء الاصطناعي مخصص للحملات الإعلانية ومنصات التواصل.",
+        aiVideo5Title: "فيديو إعلاني بالذكاء الاصطناعي 3",
+        aiVideo5Desc: "مشهد فيديو احترافي بالذكاء الاصطناعي يجمع بين الواقعية البصرية والإخراج الإبداعي.",
+        aiVideo6Title: "فيديو إعلاني بالذكاء الاصطناعي 4",
+        aiVideo6Desc: "مقطع فيديو ترويجي متكامل تم إنتاجه بتقنيات الذكاء الاصطناعي لعرض المنتجات والخدمات بأسلوب عصري."
       }
     },
     journey: {
-      title: "مسيرتنا وخبراتنا",
+      title: "مسيرتي وخبراتي",
       milestones: [
         {
           title: "البرمجة المتكاملة",
           subtitle: "تطوير المواقع والتطبيقات",
-          desc: "نجحنا في تصميم وتطوير ونشر منصات ويب قوية وتطبيقات هواتف ذكية متكاملة لعملائنا في السوق الجزائري."
+          desc: "نجحت في تصميم وتطوير ونشر منصات ويب قوية وتطبيقات هواتف ذكية متكاملة لعملائي في السوق الجزائري."
         },
         {
           title: "تصميم واجهات وتجربة المستخدم UI/UX",
           subtitle: "تصميم الهويات البصرية",
-          desc: "نصمم واجهات عصرية للهواتف والمواقع، شعارات مخصصة، وحزم تصاميم جرافيك تعبر عن جوهر علامتك التجارية."
+          desc: "أصمم واجهات عصرية للهواتف والمواقع، شعارات مخصصة، وحزم تصاميم جرافيك تعبر عن جوهر علامتك التجارية."
         },
         {
           title: "مونتاج الفيديو الاحترافي",
           subtitle: "صناعة المحتوى المرئي",
-          desc: "ننتج فيديوهات ترويجية، إعلانات تجارية، موشن جرافيك، وتعديل محتوى يوتيوب بأسلوب يجذب المشاهد ويقنعه."
+          desc: "أنتج فيديوهات ترويجية، إعلانات تجارية، موشن جرافيك، وفيديوهات ذكاء اصطناعي بأسلوب يجذب المشاهد ويقنعه."
         },
         {
           title: "حملات الإعلانات الممولة",
           subtitle: "التسويق الرقمي والسوشيال ميديا",
-          desc: "نساعدك في زيادة مبيعاتك عبر حملات تسويقية مستهدفة ومدروسة على فيسبوك، إنستغرام، غوغل وتيك توك."
+          desc: "أساعدك في زيادة مبيعاتك عبر حملات تسويقية مستهدفة ومدروسة على فيسبوك، إنستغرام، غوغل وتيك توك."
         }
       ]
     },
-    footer: "حقوق النشر © وجدة تيك. جميع الحقوق محفوظة."
+    footer: "حقوق النشر © 2026 Salhi Roumeissa. جميع الحقوق محفوظة."
   },
   fr: {
     dir: "ltr",
     nav: {
-      brand: "Wajda Tech",
+      brand: "Salhi Roumeissa",
       home: "Accueil",
       services: "Services",
       portfolio: "Portfolio",
-      contact: "Contact"
+      contact: "Me contacter"
     },
     hero: {
-      welcome: "Nous sommes Wajda Tech",
+      welcome: "Je suis Salhi Roumeissa",
       typing: [
         "Développement de Sites Web",
         "Applications Mobiles",
         "Design d'interface UI/UX",
         "Montage Vidéo Professionnel",
-        "Campagnes de Publicités Sponsorisées"
+        "Vidéos & Automatisation IA"
       ],
-      description: "Votre partenaire pour le succès numérique en Algérie 🇩🇿. Nous concevons et développons des solutions logicielles intégrées : sites web modernes, applications mobiles sur mesure, systèmes intelligents, designs de marque créatifs, montage vidéo à fort impact et campagnes publicitaires sponsorisées pour booster votre activité.",
+      description: "Développeuse Full Stack & Designer en Algérie 🇩🇿. Je conçois et développe des solutions numériques complètes : sites web modernes, applications mobiles sur mesure, vidéos et automatisations IA, identités visuelles créatives et montage vidéo percutant.",
       btnEmail: "Envoyer un e-mail",
       btnWhatsapp: "Discuter sur WhatsApp"
     },
     services: {
-      title: "Ce que nous pouvons faire pour vous",
-      badge: "Services",
-      description: "Découvrez les services numériques haut de gamme proposés par Wajda Tech, conçus pour assurer la réussite et la croissance de votre entreprise.",
+      title: "Ce que je peux faire pour vous",
+      badge: "Mes Services",
+      description: "Découvrez les services numériques haut de gamme que je propose pour assurer la réussite et la croissance de votre activité.",
       webDev: {
         title: "Développement Web & Mobile",
-        desc: "Nous concevons et développons des sites web dynamiques et des applications mobiles sur mesure adaptées à vos besoins avec des performances optimales."
+        desc: "Je conçois et développe des sites web dynamiques et des applications mobiles sur mesure adaptées à vos besoins avec des performances optimales."
       },
       design: {
         title: "Design UI/UX & Graphique",
-        desc: "Nous créons des interfaces utilisateur esthétiques, modernes et intuitives, ainsi que des identités visuelles professionnelles qui captent l'attention."
+        desc: "Je crée des interfaces utilisateur esthétiques, modernes et intuitives, ainsi que des identités visuelles professionnelles qui captent l'attention."
       },
       video: {
         title: "Montage Vidéo Professionnel",
-        desc: "Nous fournissons des services de montage vidéo, de post-production et de motion design pour produire un contenu commercial attrayant et percutant."
+        desc: "Je fournis des services de montage vidéo, de post-production et de motion design pour produire un contenu commercial attrayant et percutant."
       },
       ads: {
         title: "Campagnes de Publicités",
-        desc: "Nous gérant et optimisons des campagnes publicitaires payantes sur les réseaux sociaux pour maximiser votre visibilité et vos ventes."
+        desc: "Je gère et optimise des campagnes publicitaires payantes sur les réseaux sociaux pour maximiser votre visibilité et vos ventes."
       }
     },
     work: {
-      title: "Nos Projets & Réalisations",
-      description: "Parcourez les projets et solutions numériques conçus et réalisés avec succès par l'équipe de Wajda Tech.",
+      title: "Mes Projets & Réalisations",
+      description: "Parcourez les projets et solutions numériques conçus et réalisés avec succès.",
       filterAll: "Tous les projets",
       filterWeb: "Sites Web",
       filterApp: "Applications",
       filterDesign: "Design UI/UX",
       filterVideo: "Montage Vidéo",
-      filterAI: "Automation IA",
+      filterAI: "Vidéos IA",
       btnView: "Voir le projet",
       projects: {
         houcine: "Une plateforme e-commerce rapide et entièrement responsive développée pour la vente en détail de téléphones mobiles et accessoires.",
         academy: "Une plateforme académique interactive proposant des cours, des quiz et des outils d'apprentissage en ligne pour les étudiants algériens.",
         afiidah: "Un site web d'entreprise haut de gamme présentant les services avec des mises en page dynamiques et une ergonomie moderne.",
+        hsaLaserTitle: "HSA Laser - Landing Page Médico-Esthétique",
+        hsaLaser: "Page de destination (Landing Page) moderne et percutante pour un centre médico-esthétique spécialisé dans l'épilation au laser.",
+        oquijaTitle: "Oquija - Site Web de Clinique Médicale",
+        oquija: "Site web complet pour une clinique médicale présentant les spécialités et services de santé avec un design élégant et responsive.",
         dawidoc: "Une application complète de prise de rendez-vous médicaux et de recherche de praticiens pour faciliter l'accès aux soins.",
         linkus: "Design d'interface et d'expérience utilisateur (UI/UX) pour l'application Linkus, axé sur l'accessibilité et la modernité.",
         designSocial: "Un pack de designs professionnels pour réseaux sociaux afin de booster l'engagement et l'identité visuelle de marque.",
         designBranding: "Identité visuelle complète et supports marketing créés pour renforcer la présence et la notoriété de la marque.",
         designVisual: "Bannières créatives, visuels publicitaires et concepts vectoriels adaptés à l'identité visuelle de l'entreprise.",
         videoCommercial: "Montage vidéo commercial dynamique intégrant des effets spéciaux haut de gamme et un étalonnage professionnel.",
+        videoPromo2Title: "Montage Vidéo Créatif & Dynamique",
+        videoPromo2: "Montage vidéo promotionnel soigné avec transitions fluides, étalonnage des couleurs et rythme captivant.",
         videoTafadis: "Montage publicitaire dynamique avec sound design professionnel, étalonnage des couleurs et titres percutants.",
         videoCake: "Vidéo promotionnelle courte pour la pâtisserie avec transitions fluides et montage culinaire soigné.",
         videoYoutube: "Production vidéo de qualité pour YouTube avec incrustations personnalisées, graphismes et égalisation audio.",
-        aiChatbot: "Intégration d'agents conversationnels intelligents basés sur l'IA pour automatiser le support client 24/7."
+        aiVideo1Title: "Animation de détails de robe par IA",
+        aiVideo1Desc: "Transformation d'une image fixe en vidéo professionnelle mettant en valeur les détails grâce à l'IA.",
+        aiVideo2Title: "Image vers Vidéo par IA",
+        aiVideo2Desc: "Animation d'images fixes en scènes vidéo dynamiques et réalistes propulsées par l'intelligence artificielle.",
+        aiVideo3Title: "Vidéo Promotionnelle IA 1",
+        aiVideo3Desc: "Création de vidéo promotionnelle générée par IA avec une qualité visuelle élevée et des mouvements fluides.",
+        aiVideo4Title: "Vidéo Promotionnelle IA 2",
+        aiVideo4Desc: "Conception et animation de contenu visuel attractif par IA pour les réseaux sociaux et campagnes.",
+        aiVideo5Title: "Vidéo Promotionnelle IA 3",
+        aiVideo5Desc: "Séquence vidéo professionnelle générée par IA alliant réalisme visuel et mise en scène créative.",
+        aiVideo6Title: "Vidéo Promotionnelle IA 4",
+        aiVideo6Desc: "Clip promotionnel moderne produit par intelligence artificielle pour valoriser vos produits et services."
       }
     },
     journey: {
-      title: "Notre Parcours & Expérience",
+      title: "Mon Parcours & Expérience",
       milestones: [
         {
           title: "Programmation Complète",
           subtitle: "Développement Web & Mobile",
-          desc: "Nous concevons, développons et déployons des plateformes web robustes et des applications mobiles sur mesure avec un code propre."
+          desc: "Je conçois, développe et déploie des plateformes web robustes et des applications mobiles sur mesure avec un code propre."
         },
         {
           title: "Design UI/UX & Graphique Créatif",
           subtitle: "Identité Visuelle de Marque",
-          desc: "Nous façonnons des identités numériques. Interfaces modernes, logos, chartes graphiques et visuels pour réseaux sociaux."
+          desc: "Je façonne des identités numériques : interfaces modernes, logos, chartes graphiques et visuels pour réseaux sociaux."
         },
         {
-          title: "Montage Vidéo Professionnel",
-          subtitle: "Production Média Créative",
-          desc: "Nous réalisons des vidéos promotionnelles, des publicités et du motion design pour captiver et fidéliser votre audience."
+          title: "Montage Vidéo & IA Créative",
+          subtitle: "Production Média & IA",
+          desc: "Je réalise des vidéos promotionnelles, publicités, motion design et vidéos générées par IA pour captiver votre audience."
         },
         {
           title: "Publicités Sponsorisées & Campagnes",
           subtitle: "Marketing & Acquisition client",
-          desc: "Nous propulsons votre activité en ligne grâce à des campagnes ciblées et performantes sur Facebook, Instagram, Google et TikTok."
+          desc: "Je propulse votre activité en ligne grâce à des campagnes ciblées et performantes sur Facebook, Instagram, Google et TikTok."
         }
       ]
     },
-    footer: "Copyright © Wajda Tech. Tous droits réservés."
+    footer: "Copyright © 2026 Salhi Roumeissa. Tous droits réservés."
   },
   en: {
     dir: "ltr",
     nav: {
-      brand: "Wajda Tech",
+      brand: "Salhi Roumeissa",
       home: "Home",
       services: "Services",
       portfolio: "Portfolio",
-      contact: "Contact"
+      contact: "Contact Me"
     },
     hero: {
-      welcome: "We are Wajda Tech",
+      welcome: "I'm Salhi Roumeissa",
       typing: [
-        "Web Development",
-        "Mobile Applications",
-        "UI/UX & Graphic Design",
-        "Video Editing",
-        "Sponsored Ads"
+        "a Web Developer",
+        "a Mobile App Developer",
+        "a UI/UX & Graphic Designer",
+        "a Video Editor",
+        "an AI Automation & Video Creator"
       ],
-      description: "Your partner for digital success in Algeria 🇩🇿. We design and build integrated software solutions: modern websites, custom mobile applications, smart systems, creative branding designs, high-impact video editing, and sponsored advertising campaigns to elevate your business.",
-      btnEmail: "Email Us",
+      description: "I'm a Full Stack Developer & Designer in Algeria 🇩🇿 who bridges automation and creativity — building modern websites, custom mobile apps, AI-generated videos & workflows, creative branding designs, and high-impact video editing.",
+      btnEmail: "Email Me",
       btnWhatsapp: "Chat on WhatsApp"
     },
     services: {
-      title: "What We Can Do For You",
+      title: "What I Can Do For You",
       badge: "Services",
-      description: "Discover the premium digital services Wajda Tech offers, designed to ensure the success and growth of your business.",
+      description: "Discover the digital services I offer, designed to bring ideas to life and ensure the success and growth of your business.",
       webDev: {
         title: "Web & App Development",
-        desc: "We design and build dynamic, high-performance web applications and custom mobile applications tailored to your business needs."
+        desc: "I design and build dynamic, high-performance web applications and custom mobile applications tailored to your business needs."
       },
       design: {
         title: "UI/UX & Graphic Design",
-        desc: "We craft beautiful, modern, and user-friendly user interfaces alongside professional branding designs that capture attention."
+        desc: "I craft beautiful, modern, and user-friendly interfaces alongside professional branding designs that capture attention."
       },
       video: {
         title: "Professional Video Editing",
-        desc: "We provide premium video editing, post-production, motion graphics, and content creation services to showcase your services."
+        desc: "I provide premium video editing, post-production, motion graphics, and AI video content creation to showcase your brand."
       },
       ads: {
         title: "Sponsored Ads Campaigns",
-        desc: "We set up, manage, and optimize high-converting sponsored advertising campaigns on social media to scale your sales."
+        desc: "I set up, manage, and optimize high-converting sponsored advertising campaigns on social media to scale your sales."
       }
     },
     work: {
-      title: "Our Work & Projects",
-      description: "Browse through the projects and digital solutions successfully designed and built by the Wajda Tech team.",
+      title: "My Work & Projects",
+      description: "Browse through the projects and digital solutions I have designed and built.",
       filterAll: "All Projects",
       filterWeb: "Websites",
       filterApp: "Mobile Apps",
       filterDesign: "UI/UX & Design",
       filterVideo: "Video Editing",
-      filterAI: "AI Automation",
+      filterAI: "AI Videos",
       btnView: "View Project",
       projects: {
         houcine: "A fast, fully responsive e-commerce platform developed for mobile phones and accessories retail. Optimized for high performance and seamless user checkout experience.",
         academy: "An interactive educational academy platform offering courses, quizzes, and live streaming tools for Algerian students.",
         afiidah: "A premium corporate website featuring dynamic layouts, services presentation, and optimized search presence.",
+        hsaLaserTitle: "HSA Laser - Aesthetic Medical Landing Page",
+        hsaLaser: "A high-converting landing page for a medical aesthetic center specializing in laser hair removal, crafted with a sleek and modern layout.",
+        oquijaTitle: "Oquija - Medical Clinic Website",
+        oquija: "A comprehensive medical clinic website showcasing healthcare specialties and services with a clean, responsive user experience.",
         dawidoc: "A comprehensive doctor booking and healthcare services application, offering easy slot reservation and physician lookups.",
         linkus: "User Interface and Experience design for Linkus, prioritizing seamless onboarding flows and modern layouts.",
         designSocial: "A high-impact social media post design package tailored to boost engagement and convey branding identity.",
         designBranding: "Visual branding identity assets created to establish a strong corporate profile for marketing channels.",
         designVisual: "Elegant marketing visuals, banner concepts, and custom vector layouts designed to fit brand aesthetics.",
         videoCommercial: "A premium marketing and promo video featuring cinematic grading, visual effects, and professional transitions.",
+        videoPromo2Title: "Creative Promo Video Edit",
+        videoPromo2: "Polished promotional video edit featuring smooth transitions, color grading, and engaging pacing.",
         videoTafadis: "A high-impact commercial promo ad edit incorporating dynamic sound design, color grading, and titles.",
         videoCake: "Cinematic marketing short-form video featuring smooth transitions and professional culinary visual editing.",
         videoYoutube: "Engaging and polished YouTube video production with custom overlays, zoom effects, and audio leveling.",
-        aiChatbot: "Smart AI-powered chatbot integration engineered to automate corporate customer service and FAQ response streams."
+        aiVideo1Title: "AI Dress Details Animation",
+        aiVideo1Desc: "Transforming a static image into a dynamic AI-generated video highlighting intricate dress details.",
+        aiVideo2Title: "AI Image-to-Video Animation",
+        aiVideo2Desc: "Animating still photography into realistic, engaging video motion using generative AI.",
+        aiVideo3Title: "AI Showcase Video 1",
+        aiVideo3Desc: "Creative promotional video produced with AI featuring smooth motion and high visual fidelity.",
+        aiVideo4Title: "AI Showcase Video 2",
+        aiVideo4Desc: "AI-powered visual storytelling tailored for modern social media and advertising campaigns.",
+        aiVideo5Title: "AI Showcase Video 3",
+        aiVideo5Desc: "Professional AI video production combining visual realism with creative direction.",
+        aiVideo6Title: "AI Showcase Video 4",
+        aiVideo6Desc: "Modern AI-generated commercial clip designed to showcase products and brands effectively."
       }
     },
     journey: {
-      title: "Our Journey & Experience",
+      title: "My Journey & Experience",
       milestones: [
         {
           title: "Comprehensive Programming",
           subtitle: "Web & App Development",
-          desc: "We successfully design, develop, and deploy robust web platforms and custom mobile applications following SOLID principles."
+          desc: "I design, develop, and deploy robust web platforms and custom mobile applications following SOLID principles."
         },
         {
           title: "Creative UI/UX & Graphic Design",
           subtitle: "Visual Brand Identity",
-          desc: "We shape digital identities. Our designs include user-friendly interfaces, logos, and high-impact visual marketing assets."
+          desc: "I shape digital identities with user-friendly interfaces, logos, and high-impact visual marketing assets."
         },
         {
-          title: "Professional Video Editing",
+          title: "Professional Video Editing & AI",
           subtitle: "Creative Media Production",
-          desc: "We edit engaging videos, advertisements, animations, and corporate reels using high-end post-production tools."
+          desc: "I edit engaging videos, advertisements, animations, and AI-powered reels using modern post-production tools."
         },
         {
           title: "Sponsored Ads & Campaigns",
           subtitle: "Marketing & Sponsorship",
-          desc: "We scale your business online by planning and running targeted, high-converting paid social media campaigns."
+          desc: "I help scale businesses online by planning and running targeted, high-converting paid social media campaigns."
         }
       ]
     },
-    footer: "Copyright © Wajda Tech. All rights reserved."
+    footer: "Copyright © 2026 Salhi Roumeissa. All rights reserved."
   }
 };
 
@@ -315,6 +366,22 @@ const getProjectsList = (t) => [
     image: "afiidah.png",
     description: t.work.projects.afiidah,
     projectUrl: "https://afiidah.com/"
+  },
+  {
+    projectName: t.work.projects.hsaLaserTitle,
+    category: "Web",
+    date: t.work.filterWeb,
+    image: "photo_2026-12-10_00-55-57.jpg",
+    description: t.work.projects.hsaLaser,
+    projectUrl: "http://hsalaser.com/"
+  },
+  {
+    projectName: t.work.projects.oquijaTitle,
+    category: "Web",
+    date: t.work.filterWeb,
+    image: "photo_2026-12-10_00-56-07.jpg",
+    description: t.work.projects.oquija,
+    projectUrl: "https://oquija.com/"
   },
   {
     projectName: "DawiDoc",
@@ -365,6 +432,14 @@ const getProjectsList = (t) => [
     projectUrl: "https://wa.me/213781040546"
   },
   {
+    projectName: t.work.projects.videoPromo2Title,
+    category: "Video",
+    date: t.work.filterVideo,
+    image: "video_2026-12-10_00-38-28.mp4",
+    description: t.work.projects.videoPromo2,
+    projectUrl: "https://wa.me/213781040546"
+  },
+  {
     projectName: "Tafadis Video Ad",
     category: "Video",
     date: t.work.filterVideo,
@@ -389,11 +464,51 @@ const getProjectsList = (t) => [
     projectUrl: "https://wa.me/213781040546"
   },
   {
-    projectName: "Wajda AI Assistant",
+    projectName: t.work.projects.aiVideo1Title,
     category: "AI",
     date: t.work.filterAI,
-    image: "ai-automation.jpg",
-    description: t.work.projects.aiChatbot,
+    image: "Animate_image_showing_dress_details_109a4a50.mp4",
+    description: t.work.projects.aiVideo1Desc,
+    projectUrl: "https://wa.me/213781040546"
+  },
+  {
+    projectName: t.work.projects.aiVideo2Title,
+    category: "AI",
+    date: t.work.filterAI,
+    image: "حرك_الصورة_اجعلها_فيديو_20260925145411.mp4",
+    description: t.work.projects.aiVideo2Desc,
+    projectUrl: "https://wa.me/213781040546"
+  },
+  {
+    projectName: t.work.projects.aiVideo3Title,
+    category: "AI",
+    date: t.work.filterAI,
+    image: "copy_D54831EF-EBDD-4DBB-AAD7-A472F6CEFE65.mp4",
+    description: t.work.projects.aiVideo3Desc,
+    projectUrl: "https://wa.me/213781040546"
+  },
+  {
+    projectName: t.work.projects.aiVideo4Title,
+    category: "AI",
+    date: t.work.filterAI,
+    image: "copy_051F7FE7-25BD-419E-A50C-60ECE9FB2F4C.mp4",
+    description: t.work.projects.aiVideo4Desc,
+    projectUrl: "https://wa.me/213781040546"
+  },
+  {
+    projectName: t.work.projects.aiVideo5Title,
+    category: "AI",
+    date: t.work.filterAI,
+    image: "video_2026-12-10_00-38-21.mp4",
+    description: t.work.projects.aiVideo5Desc,
+    projectUrl: "https://wa.me/213781040546"
+  },
+  {
+    projectName: t.work.projects.aiVideo6Title,
+    category: "AI",
+    date: t.work.filterAI,
+    image: "video_2026-12-10_00-38-33.mp4",
+    description: t.work.projects.aiVideo6Desc,
     projectUrl: "https://wa.me/213781040546"
   }
 ];
@@ -422,6 +537,61 @@ document.addEventListener('DOMContentLoaded', () => {
     currentLang = e.target.value;
     updateLanguage(currentLang);
   });
+
+  // Mouse Aura Effect (matching index (6).html)
+  const aura = document.getElementById('aura');
+  if (aura) {
+    document.addEventListener('mousemove', (e) => {
+      requestAnimationFrame(() => {
+        aura.style.setProperty('--x', `${e.clientX}px`);
+        aura.style.setProperty('--y', `${e.clientY}px`);
+      });
+    });
+  }
+
+  // Three.js Particle Background (matching index (6).html)
+  const bgCanvas = document.getElementById('bg-canvas');
+  if (bgCanvas && typeof THREE !== 'undefined') {
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+    camera.position.z = 5;
+
+    const renderer = new THREE.WebGLRenderer({ canvas: bgCanvas, alpha: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+    const particlesGeometry = new THREE.BufferGeometry();
+    const particlesCount = 5000;
+    const posArray = new Float32Array(particlesCount * 3);
+    for (let i = 0; i < particlesCount * 3; i++) {
+      posArray[i] = (Math.random() - 0.5) * 100;
+    }
+    particlesGeometry.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
+
+    const particlesMaterial = new THREE.PointsMaterial({
+      size: 0.025,
+      color: 0x8b5cf6,
+      transparent: true,
+      blending: THREE.AdditiveBlending
+    });
+
+    const particles = new THREE.Points(particlesGeometry, particlesMaterial);
+    scene.add(particles);
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    function animateThreeJS() {
+      requestAnimationFrame(animateThreeJS);
+      particles.rotation.y += 0.0001;
+      particles.rotation.x += 0.0002;
+      renderer.render(scene, camera);
+    }
+    animateThreeJS();
+  }
 });
 
 // Update Language on the Page
@@ -549,17 +719,20 @@ function renderProjects(t) {
     let mediaHtml = '';
     if (isVideo) {
       mediaHtml = `
-        <video controls loop muted playsinline>
+        <video autoplay controls loop muted playsinline preload="auto">
           <source src="${p.image}" type="video/mp4">
           Your browser does not support the video tag.
         </video>
       `;
     } else {
-      mediaHtml = `<img src="${p.image}" alt="${p.projectName}" loading="lazy">`;
+      mediaHtml = `
+        <img class="project-thumb" src="${p.image}" alt="${p.projectName}" loading="lazy">
+        <img class="project-popout" src="${p.image}" alt="" aria-hidden="true" loading="lazy">
+      `;
     }
     
     card.innerHTML = `
-      <div class="project-media-wrapper">
+      <div class="project-media-wrapper ${isVideo ? '' : 'has-image'}">
         ${mediaHtml}
       </div>
       <div class="project-details">
@@ -577,6 +750,40 @@ function renderProjects(t) {
       </div>
     `;
     
+    if (isVideo) {
+      const videoEl = card.querySelector('video');
+      videoEl.muted = true;
+      videoEl.defaultMuted = true;
+      videoEl.play().catch(() => {});
+    } else {
+      const mediaWrapper = card.querySelector('.project-media-wrapper');
+      const popout = card.querySelector('.project-popout');
+      const updatePopoutPosition = () => {
+        const rect = mediaWrapper.getBoundingClientRect();
+        const maxW = Math.min(window.innerWidth * 0.9, 760);
+        const maxH = window.innerHeight * 0.85;
+        const nw = popout.naturalWidth || rect.width;
+        const nh = popout.naturalHeight || rect.height;
+        const scale = Math.min(maxW / nw, maxH / nh, 1.5);
+        const targetW = Math.round(nw * scale);
+        const targetH = Math.round(nh * scale);
+        const pad = 16;
+        const cx = Math.max(
+          pad + targetW / 2,
+          Math.min(window.innerWidth - pad - targetW / 2, rect.left + rect.width / 2)
+        );
+        const cy = Math.max(
+          pad + targetH / 2,
+          Math.min(window.innerHeight - pad - targetH / 2, rect.top + rect.height / 2)
+        );
+        popout.style.setProperty('--pop-w', `${targetW}px`);
+        popout.style.setProperty('--pop-h', `${targetH}px`);
+        popout.style.setProperty('--pop-x', `${cx}px`);
+        popout.style.setProperty('--pop-y', `${cy}px`);
+      };
+      mediaWrapper.addEventListener('mouseenter', updatePopoutPosition);
+    }
+
     projectsGrid.appendChild(card);
   });
 }
